@@ -1,22 +1,80 @@
-# Nitesh Kumhar — Data Science & AI Portfolio
+# Nitesh Kumhar
 
-A personal portfolio built with React, TypeScript, Vite, GSAP/ScrollTrigger, Lenis, and Tailwind CSS. It features a light/dark theme switch, a framed portrait, resume-based project and education details, a scroll-responsive skills carousel, and a Netlify Forms contact form.
+### Data Science · Machine Learning · Computer Vision
+
+Personal portfolio for my work and learning in data science, applied AI, computer vision, and automation. Built to present my background, selected projects, skills, education, and contact details in one responsive experience.
+
+[GitHub](https://github.com/niteshkumhar) · [LinkedIn](https://www.linkedin.com/in/niteshkumhar14/)
+
+---
+
+## Portfolio highlights
+
+- Responsive layout with a light/dark theme switch.
+- Interactive portrait and project-card hover effects.
+- Smooth scrolling, scroll-triggered reveals, and a skills carousel that responds to scrolling.
+- Sections for my introduction, skills, education, certificates, projects, and collaboration enquiries.
+- Contact form configured for Netlify Forms.
+
+## Selected projects
+
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| **PCB-Sentry AOI** | Automated PCB defect inspection; the project reports approximately 98% detection accuracy and uses 1,500 DeepPCB image pairs. | YOLOv8, OpenCV, Flask, SQLite |
+| **LinkedIn Autonomous AI Agent** | Human-reviewed workflow for drafting and managing LinkedIn content. *In progress.* | n8n, Gemini, Telegram, Gmail API |
+| **Plant Disease Detection** | Image classification with a convolutional neural network. | Python, TensorFlow, Keras |
+| **AI Virtual Assistant** | Voice interaction, NLP, and API integrations. | Python, NLP, APIs |
+| **ColivSync** | Co-living platform for bookings, budgets, and shared expenses; contributed to backend and APIs as part of a team. | Node.js, Express, SQLite |
+
+Project metrics reflect information from my resume.
+
+## Technology
+
+- React and TypeScript
+- Vite
+- Tailwind CSS
+- GSAP with ScrollTrigger
+- Lenis
+- Netlify Forms
 
 ## Run locally
 
-```sh
+Use Node.js 22 and npm.
+
+```bash
 npm install
 npm run dev
 ```
 
-Run the production checks with `npm run build` and `npm run lint`.
+The development server prints its local URL in the terminal. To run the production checks and preview:
 
-## Personal assets
+```bash
+npm run build
+npm run lint
+npm run preview
+```
 
-- The portrait image is at `public/images/nitesh-cutout.png`.
-- The resume download is served from `public/Nitesh-Kumhar-Resume.pdf`.
-- Resume-derived portfolio content is in `src/components/ui/sections/`.
-- Add a project's GitHub repository URL to its `githubUrl` field in `src/components/ui/sections/ProjectsSection.tsx`. The project card displays a **VIEW SOURCE** link when that field is non-empty.
-- The contact form uses Netlify Forms; deploy the site to Netlify and enable form-submission email notifications in the Netlify dashboard. In local development, it shows a mailto fallback instead of reporting a false success.
+## Add project repository links
 
-Update the portfolio sections and links when adding new projects, certificates, or contact details. Project metrics are limited to figures stated in the supplied resume.
+In `src/components/ui/sections/ProjectsSection.tsx`, add a repository URL to the matching project's `githubUrl` field:
+
+```ts
+githubUrl: 'https://github.com/your-user/your-project',
+```
+
+The project card shows a **VIEW SOURCE** link when this field is set.
+
+## Deploy and contact form
+
+This site is configured for Netlify. Connect the GitHub repository to Netlify and use:
+
+- **Build command:** `npm run build`
+- **Publish directory:** `dist`
+
+Enable form detection in Netlify if prompted, then redeploy. The form is named `collaboration`; configure an email notification in Netlify to receive submissions. The local development form does not send messages and instead provides an email fallback.
+
+## Portfolio assets
+
+- Portrait: `public/images/nitesh-cutout.png`
+- Resume: `public/Nitesh-Kumhar-Resume.pdf`
+- Portfolio sections: `src/components/ui/sections/`
