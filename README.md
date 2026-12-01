@@ -59,7 +59,7 @@ npm run preview
 In `src/components/ui/sections/ProjectsSection.tsx`, add a repository URL to the matching project's `githubUrl` field:
 
 ```ts
-githubUrl: 'https://github.com/your-user/your-project',
+githubUrl: '[https://github.com/your-user/your-project](https://github.com/niteshkumhar/3D-portfolio-nitesh-s.git)',
 ```
 
 The project card shows a **VIEW SOURCE** link when this field is set.
